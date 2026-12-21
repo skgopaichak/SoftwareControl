@@ -1,4 +1,4 @@
-BOM=2026-11-20
+BOM=2026-12-30
 XLBooster=2027-01-15
 RibbonXStudio=2027-03-31
 LiveBridge=2027-06-30
